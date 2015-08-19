@@ -31,24 +31,24 @@ the audio area/room
 
 ### Instruments/Effects/Controller
 
-  * Analog Modular Synths
-  * Korg Monotrons (Normal, Duo, Delay) (@woodworker)
-  * Korg Kaossilator 2 (@woodworker)
-  * Doepfer MS-404
-  * Arturia Microbrute (@woodworker)
-  * Arturia Beatstep (@woodworker)
-  * Teenage Engineering Pocket Operator PO-14 Sub (@woodworker)
-  * Novation Drumstation
-  * Atari Punk Console (@woodworker)
-  * Chaos NAND Synth (@woodworker)
-  * ehx Distortion Stompbox
-  * ehx Delay Stompbox
-  * Korg MS20-Mini
-  * Octatrack
-  * ehx RingThing
-  * Microgranny 2
-  * styrmon BlueSky
-  * a floppy organ (https://www.youtube.com/watch?v=dxOKmIyRbx8) (@coon42)
+  * [ ] Analog Modular Synth Koffer (dave [c-base])
+  * [x] Korg Monotrons (Normal, Duo, Delay) (@woodworker)
+  * [x] Korg Kaossilator 2 (@woodworker)
+  * [ ] Doepfer MS-404 (heiko [cbase])
+  * [x] Arturia Microbrute (@woodworker)
+  * [x] Arturia Beatstep (@woodworker)
+  * [x] Teenage Engineering Pocket Operator PO-14 Sub (@woodworker)
+  * [ ] Novation Drumstation (heiko [c-base])
+  * [x] Atari Punk Console (@woodworker)
+  * [x] Chaos NAND Synth (@woodworker)
+  * [ ] ehx Distortion Stompbox (Psychotronic)
+  * [ ] ehx Delay Stompbox (Psychotronic)
+  * [ ] Korg MS20-Mini (Psychotronic)
+  * [ ] Octatrack (Psychotronic)
+  * [ ] ehx RingThing (Psychotronic)
+  * [ ] Microgranny 2 (Psychotronic)
+  * [ ] styrmon BlueSky (Psychotronic)
+  * [ ] a floppy organ (https://www.youtube.com/watch?v=dxOKmIyRbx8) (@coon42)
 
 ### Audio equipment
 
