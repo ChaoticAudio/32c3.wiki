@@ -10,9 +10,9 @@ maybe we should also think about basic "modular" capabilities
 with simple breadboard cables
 
 ## Ideas
-  * Atari Punk Console, based on 556
-  * Chaos NAND, based on 4093
-  * Baby10 Step Sequencer, based on CD4017B
+  * Atari Punk Console, based on 556 (NE556 ~0,12 EUR @ aliexpress)
+  * Chaos NAND, based on 4093 (CD4093BE ~0,08 EUR @ aliexpress)
+  * Baby10 Step Sequencer, based on CD4017B (CD4017B ~0,07 EUR @ aliexpress)
   * Some basic Low-pass/High-pass Filter (RC Filter)
   * Maybe some kind of Keyboard like input
   * some kind of distortion
