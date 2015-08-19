@@ -1,6 +1,6 @@
 # Chaos Communication Congress 2015
 
-In this area we collect ideas for a audio assembly at the cccongress.
+In this area we collect ideas for a audio assembly at the 32C3.
 The idea for this was formed at the cccamp 2015 because we all where a
 bit disappointed because the audio village was not as big as we wished.
 
