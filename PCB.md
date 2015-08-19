@@ -17,6 +17,7 @@ with simple breadboard cables
   * Maybe some kind of Keyboard like input
   * some kind of distortion
   * The PCB (0,86 EUR @ http://dirtypcbs.com/)
+  * Cheap low quality potentiometers (~0.21 EUR @ aliexpress) 
 
 ## Links
   * http://www.diyaudiocircuits.com/tutorials/8-step-sequencer/
