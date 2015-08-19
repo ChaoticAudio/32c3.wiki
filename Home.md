@@ -50,6 +50,8 @@ the audio area/room
   * [x] styrmon BlueSky (@zenhunt)
   * [ ] a floppy organ (https://www.youtube.com/watch?v=dxOKmIyRbx8) (@coon42)
 
+@woodworker
+
 ### Audio equipment
 
   * Monitors (Speakers)
