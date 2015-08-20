@@ -49,6 +49,8 @@ the audio area/room
   * [x] Microgranny 2 (@zenhunt)
   * [x] styrmon BlueSky (@zenhunt)
   * [ ] a floppy organ (https://www.youtube.com/watch?v=dxOKmIyRbx8) (@coon42)
+  * [ ] Gameboy with nanoloop (@woodworker)
+  * [ ] Nintendo DS with Korg M01
 
 ### Audio equipment
 
