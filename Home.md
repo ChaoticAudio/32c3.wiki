@@ -66,7 +66,7 @@ the audio area/room
   * Lights
   * maybe some DMX lighting
   * headphones?
-  * Streaming of the audio content that is arriving at the PA?
+  * Streaming of the audio content that is arriving at the PA? (look for "Yolo Stream" from VOC)
   * recording and putting everything under CC license?
   * lockable storage room as most of the equipment has a high to very high EUR/cm³ value (read: small enough to fit in small bags and very expensive)
 
