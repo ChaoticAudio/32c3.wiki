@@ -28,3 +28,4 @@ with simple breadboard cables
   * http://www.diyaudiocircuits.com/schematics/pt2399-echo-application-circuit/
   * http://www.diyaudiocircuits.com/schematics/pt2399-surround-delay-application-circuit/
   * http://taylancihan.com/NAND/NAND_instructions.html
+  * https://andreassiagian.wordpress.com/2013/02/22/quad-oscillator-using-4093-tutorial/
