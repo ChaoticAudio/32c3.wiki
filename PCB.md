@@ -27,3 +27,4 @@ with simple breadboard cables
   * http://www.diyaudiocircuits.com/schematics/4093-nand-gate-oscillator/
   * http://www.diyaudiocircuits.com/schematics/pt2399-echo-application-circuit/
   * http://www.diyaudiocircuits.com/schematics/pt2399-surround-delay-application-circuit/
+  * http://taylancihan.com/NAND/NAND_instructions.html
