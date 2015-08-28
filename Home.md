@@ -51,6 +51,7 @@ the audio area/room
   * [ ] a floppy organ (https://www.youtube.com/watch?v=dxOKmIyRbx8) (@coon42)
   * [ ] Gameboy with nanoloop (@woodworker)
   * [ ] Nintendo DS with Korg M01
+  * [ ] Circuit Bend Toys
 
 ### Audio equipment
 
